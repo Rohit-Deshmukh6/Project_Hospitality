@@ -1,0 +1,1 @@
+Hospitality Data Analysis | Python, Pandas & Matplotlib — Exploratory data analysis of hotel bookings to uncover insights into occupancy trends, revenue performance, booking channels, hotel categories, and guest satisfaction using Python.
