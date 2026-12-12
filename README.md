@@ -18,12 +18,9 @@ Understand hotel performance across room categories, cities, dates, hotel types,
 ```text
 hospitality-data-analysis/
 ├── README.md
-├── notebooks/
-│   └── hospitality_analysis.ipynb
+├── hospitality_analysis.ipynb
 ├── datasets/                 # Add the six source CSV files here
 ├── images/                   # Charts generated from notebook results
-├── requirements.txt
-└── .gitignore
 ```
 
 ## Dataset
