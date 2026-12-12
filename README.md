@@ -19,8 +19,8 @@ Understand hotel performance across room categories, cities, dates, hotel types,
 hospitality-data-analysis/
 ├── README.md
 ├── hospitality_analysis.ipynb
-├── datasets/                 # Add the six source CSV files here
-├── images/                   # Charts generated from notebook results
+├── datasets/                 
+├── images/                   
 ```
 
 ## Dataset
@@ -89,33 +89,4 @@ The CSV files were not included with the uploaded notebook. Add the original fil
 ### Guest experience
 ![Average guest ratings by city](images/guest_ratings.png)
 
-## How to run
 
-1. Clone this repository.
-2. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Place the six CSV files in the `datasets/` folder.
-4. Open `notebooks/hospitality_analysis.ipynb` in Jupyter Notebook or JupyterLab.
-5. Run all cells from top to bottom.
-
-## Data quality and reproducibility notes
-
-Before treating this as a final analytical deliverable, address these items in the notebook:
-
-- The guest-count filter currently uses `no_guests >= 0`. If zero guests are invalid for this dataset, use `no_guests > 0` and document the rule.
-- The revenue outlier filter uses only an upper three-standard-deviation threshold. The calculated lower threshold is not applied. Review the distribution and justify the treatment.
-- The monthly chart/question is labelled as realized revenue, but the notebook groups `revenue_generated`. Align the metric with the intended business question.
-- The weekday/weekend output uses the source label `weekeday`; standardize the spelling for presentation.
-- `ratings_given` contains many missing values in the notebook output. Calculate average ratings using non-null values and disclose the number of ratings included.
-- The August data is concatenated into `latest_df`, but the later revenue analysis shown in the notebook does not clearly use that combined dataset. Verify the intended reporting period.
-- Replace `plt.show` with `plt.show()` so the chart renders explicitly.
-- Re-run the notebook from a fresh kernel and confirm every cell executes in order. Avoid relying on variables left over from an earlier interactive session.
-
-## Author
-
-Rohit Deshmukh
-
----
-If you use this project, please cite or acknowledge the original dataset provider where required.
