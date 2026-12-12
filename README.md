@@ -46,7 +46,6 @@ The notebook references these CSV files:
 
 ## Key findings from the notebook
 
-> Values below are taken from the saved outputs in the supplied notebook. They should be revalidated after running the notebook from a clean environment with the original CSV files.
 
 | Area | Finding |
 |---|---|
