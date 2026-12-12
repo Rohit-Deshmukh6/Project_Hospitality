@@ -34,7 +34,7 @@ The notebook references these CSV files:
 - `fact_bookings.csv`
 - `new_data_august.csv`
 
-The CSV files were not included with the uploaded notebook. Add the original files to `datasets/` before publishing a fully reproducible repository. Confirm that you have permission to redistribute the data; otherwise provide source instructions or a data dictionary instead.
+
 
 ## Analysis workflow
 
